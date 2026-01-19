@@ -5,9 +5,11 @@ body {
   text-align: center;
   font-size: xx-large;
   margin-bottom: 50px;
+  color: orangered;
 }
 .list {
   font-size: large;
+  background-color: orangered;
   /* text-align: center; */
 }
 .list-item {
